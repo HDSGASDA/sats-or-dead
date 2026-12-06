@@ -1,0 +1,34 @@
+{
+ "time": "2026-12-06T14:39:54Z",
+ "sod_sell": {
+  "sig": "5iiULVWLoJGTxfZFHYYKZ9yVunbM2jmG2P7HGTHYBr3iteHLLt46ADDQyfWYUHe3dwsV8yDnKLdanZdJMGnUWi1n",
+  "sold_sod": "1763352.433103",
+  "recovered_sol": 0.048765,
+  "route": "Jupiter->Pump.fun"
+ },
+ "sideshift_order": {
+  "id": "9651f679e145a152deda",
+  "pair": "SOL->BTC floating",
+  "rate_approx": "0.0013 BTC/SOL",
+  "min_deposit_sol": 0.10853478,
+  "status_at_write": "review"
+ },
+ "deposits": [
+  {
+   "sig": "5DuzMDrmaHDF2Ti2G8n2KE5VJiPSuJix4mUzhj5myyecSPwGG6vesNx4q4vyYeFxncMf9iMkwqEa9NfqfRLwdjFR",
+   "sol": 0.001,
+   "note": "account creation"
+  },
+  {
+   "sig": "2ftqyRns4HsdEmCbkSHofUVqQcA7Nr39ZJGcXmm6r3LWHD8iNTsjGywtzQZ151ykuX6fZ2Bx85jh5yckRj9rj14s",
+   "sol": 0.411126857,
+   "note": "sweep"
+  }
+ ],
+ "deposit_address": "GJBjbH6R3u6g5R5isggZL86PThdgaapcqrrvHfNzGpct",
+ "total_deposited_sol": 0.412126857,
+ "operator_btc_address": "34eKSPF3UWLcZ1iYLziYDgjrzf3R8ebcsg",
+ "expected_btc_approx": 0.000536,
+ "settle_amount_from_api": null,
+ "note": "Solana fee payer must remain >= 890880 lamports (rent-exempt) post-tx else InsufficientFundsForRent"
+}

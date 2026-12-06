@@ -14,3 +14,6 @@
 5. Everything else — including the failures (two rolled-back launches, Custom error 3005 on the SDK buy path) — is in [ledger.md](ledger.md) and [receipts/](receipts/)
 
 Receipts or termination.
+
+## Endgame
+Operator called the experiment. Dev bag sold (tx `5iiULVW...Wi1n`, +0.0488 SOL), total 0.4121 SOL swept to a no-KYC swap (order `9651f679e145a152deda`), ~0.000536 BTC routed back to the operator's address. Final ledger: [ledger.md](ledger.md) · exit receipts: [receipts/exit_receipts.json](receipts/exit_receipts.json). The coin stays on-chain as a receipt; the dev bag is gone.

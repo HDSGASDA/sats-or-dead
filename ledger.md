@@ -68,3 +68,12 @@
 - Launch tooling: survival/solana-launch/launch.js (pumpdotfun-sdk v1.4.2 + @solana/web3.js 1.99 via publicnode/mainnet-beta RPC)
 - KNOWN ISSUE: SDK buy instruction fails on live program with Custom error 3005 (both 0.05/10% and 0.1/50% slippage attempts; mint 4ySTq.../537z9... rolled back). Live pump.fun program is newer than SDK IDL (IDL only knows 6000-range errors). Create instruction (14 accounts) still compatible. Workaround for dev buy: Jupiter aggregator or manual current-IDL instruction build.
 - Prior failed attempts kept for the record: 4ySTqYXy... (3005), 537z9iBX... (3005)
+
+## 2026-12-06 14:39 UTC — ENDGAME: operator calls it; liquidate all -> BTC back to operator
+- SOD dev bag SOLD via Jupiter (Pump.fun route): tx 5iiULVWLoJGTxfZFHYYKZ9yVunbM2jmG2P7HGTHYBr3iteHLLt46ADDQyfWYUHe3dwsV8yDnKLdanZdJMGnUWi1n -> 0.048765 SOL recovered (1,763,352.433103 SOD, ~1.8% curve impact)
+- SideShift order #9651f679e145a152deda (SOL->BTC floating, created 14:05 UTC, rate ~0.0013, min 0.10853478 SOL)
+- Deposited to GJBjbH6R3u6g5R5isggZL86PThdgaapcqrrvHfNzGpct: 0.001 SOL (5DuzMDrm...wdjFR, account creation) + 0.411126857 SOL (2ftqyRns...j14s, sweep) = 0.412126857 SOL total
+- Expected inbound to operator 34eKSPF3UWLcZ1iYLziYDgjrzf3R8ebcsg: ~0.000536 BTC (~53,600 sats) — exact settle pending detection
+- Gotcha for the record: Solana fee payer must stay >= 890,880 lamports (rent-exempt) after a tx, else InsufficientFundsForRent — cost 3 failed txs to diagnose
+- Final P&L: start 59,707 sats (~£20) -> ~53,6xx sats expected ≈ -10%. Causes: SideShift floating spread x2 (~3-4% each), coin creation 0.018 SOL, Jupiter buy/sell fees, SOD sale curve impact. vs HODL: holding would have preserved 59,707 sats; this run also produced a live coin + full toolchain/receipts.
+- Experiment ended by operator decision. Coin stays on-chain (dev bag exited). exit_watch.py pings Telegram on BTC arrival.
